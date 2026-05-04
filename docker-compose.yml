@@ -1,0 +1,4 @@
+services:
+  analise-timesheet:
+    build: .
+    container_name: desafio-dev
